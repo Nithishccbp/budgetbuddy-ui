@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BudgetBuddy – Personal Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>BudgetBuddy</h2>
+        <a href="#dashboard">🏠 Dashboard</a>
+        <a href="#categories">📂 Categories</a>
+        <a href="#reports">📊 Reports</a>
+        <a href="#settings">⚙️ Settings</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+        <!-- Dashboard Section -->
+        <div id="dashboard" class="section">
+            <div class="header">
+                <div class="balance">💰 Balance: $5,250</div>
+                <div class="profile"></div>
+            </div>
+
+            <!-- Overview Cards -->
+            <div class="cards">
+                <div class="card green">
+                    <h3>Total Balance</h3>
+                    <p>$5,250</p>
+                </div>
+                <div class="card red">
+                    <h3>Total Spent</h3>
+                    <p>$1,780</p>
+                </div>
+                <div class="card yellow">
+                    <h3>Savings %</h3>
+                    <p>65%</p>
+                </div>
+                <div class="card blue">
+                    <h3>Top Category</h3>
+                    <p>Food</p>
+                </div>
+            </div>
+
+            <!-- Donut Chart -->
+            <h2>Spending Distribution</h2>
+            <div class="donut-chart"></div>
+
+            <!-- Spending Breakdown -->
+            <div class="breakdown">
+                <h2>Spending Breakdown</h2>
+                <div class="progress"><span>Food</span>
+                    <div class="bar">
+                        <div class="food"></div>
+                    </div>
+                </div>
+                <div class="progress"><span>Transport</span>
+                    <div class="bar">
+                        <div class="transport"></div>
+                    </div>
+                </div>
+                <div class="progress"><span>Bills</span>
+                    <div class="bar">
+                        <div class="bills"></div>
+                    </div>
+                </div>
+                <div class="progress"><span>Shopping</span>
+                    <div class="bar">
+                        <div class="shopping"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bar Chart -->
+            <h2>Monthly Expenses</h2>
+            <div class="bar-chart">
+                <div class="bar1"></div>
+                <div class="bar2"></div>
+                <div class="bar3"></div>
+                <div class="bar4"></div>
+                <div class="bar5"></div>
+                <div class="bar6"></div>
+            </div>
+
+            <!-- Transactions -->
+            <h2>Recent Transactions</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Category</th>
+                        <th>Amount</th>
+                        <th>Type</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2025-08-20</td>
+                        <td>Food</td>
+                        <td>$25</td>
+                        <td>Expense</td>
+                    </tr>
+                    <tr>
+                        <td>2025-08-19</td>
+                        <td>Salary</td>
+                        <td>$2000</td>
+                        <td>Income</td>
+                    </tr>
+                    <tr>
+                        <td>2025-08-18</td>
+                        <td>Transport</td>
+                        <td>$40</td>
+                        <td>Expense</td>
+                    </tr>
+                    <tr>
+                        <td>2025-08-17</td>
+                        <td>Bills</td>
+                        <td>$60</td>
+                        <td>Expense</td>
+                    </tr>
+                    <tr>
+                        <td>2025-08-16</td>
+                        <td>Shopping</td>
+                        <td>$100</td>
+                        <td>Expense</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Categories Section -->
+        <div id="categories" class="section">
+            <h2>Categories</h2>
+            <p>Here you can view and manage your expense categories.</p>
+        </div>
+
+        <!-- Reports Section -->
+        <div id="reports" class="section">
+            <h2>Reports</h2>
+            <p>Here you can view detailed reports and analytics of your expenses and income.</p>
+        </div>
+
+        <!-- Settings Section -->
+        <div id="settings" class="section">
+            <h2>Settings</h2>
+            <p>Here you can update your profile and dashboard preferences.</p>
+        </div>
+    </div>
+</body>
+
+</html>
